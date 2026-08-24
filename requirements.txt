@@ -1,0 +1,9 @@
+# Requires Python 3.11 -- pyo (Astronify's audio backend) publishes no wheels
+# for 3.12 or newer on Windows.
+astronify==0.11
+streamlit>=1.40
+astropy>=6.0
+astropy-healpix>=1.0
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
